@@ -213,3 +213,10 @@ a:hover {
 .advantages div:hover {
     transform: translateY(-4px);
 }
+.logo {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 10px;
+}
