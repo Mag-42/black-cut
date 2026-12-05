@@ -852,3 +852,56 @@ a, button, .service, .features article,
     transition-duration: 0.01ms !important;
   }
 }
+
+/* PREMIUM WORKING HOURS */
+
+.contact-detail:has(small) {
+  align-items: center;
+}
+
+.contact-detail:has(small) div {
+  flex: 1;
+}
+
+.contact-detail:has(small) small {
+  display: block;
+}
+
+.contact-detail:nth-of-type(3) {
+  background: rgba(214, 179, 106, 0.06);
+  border: 1px solid rgba(214, 179, 106, 0.25);
+  border-radius: 9px;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.contact-detail:nth-of-type(3) .contact-icon {
+  width: 48px;
+  height: 48px;
+  font-size: 23px;
+  background: rgba(214, 179, 106, 0.08);
+}
+
+.contact-detail:nth-of-type(3) p {
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-top: 8px;
+  color: #f5f3ed;
+}
+
+.contact-detail:nth-of-type(3) small {
+  color: #d6b36a;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+@media (max-width: 700px) {
+  .contact-detail:nth-of-type(3) {
+    padding: 17px;
+  }
+
+  .contact-detail:nth-of-type(3) p {
+    font-size: 20px;
+  }
+}
