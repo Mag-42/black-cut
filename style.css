@@ -628,3 +628,227 @@ footer small {
     box-sizing: border-box;
   }
 }
+
+/* BLACK CUT — PREMIUM EXPERIENCE */
+
+/* Плавная прокрутка */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Плавные переходы */
+a, button, .service, .features article,
+.gallery-grid img, .contacts-info {
+  transition: all 0.35s ease;
+}
+
+/* Появление главного экрана */
+.hero-content {
+  animation: heroReveal 1s ease both;
+}
+
+.hero-caption {
+  animation: fadeUp 1.2s ease both;
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Заголовки */
+.section h2,
+.final-cta h2 {
+  letter-spacing: -1px;
+}
+
+/* Услуги */
+.service {
+  transition: padding 0.3s ease, background 0.3s ease;
+}
+
+.service:hover {
+  padding-left: 15px;
+  padding-right: 15px;
+  background: rgba(214, 179, 106, 0.045);
+}
+
+.service strong {
+  transition: color 0.3s ease;
+}
+
+.service:hover strong {
+  color: #d6b36a;
+}
+
+/* Карточки преимуществ */
+.features article {
+  padding: 22px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+.features article:hover {
+  border-color: rgba(214, 179, 106, 0.35);
+  transform: translateY(-5px);
+  background: rgba(214, 179, 106, 0.035);
+}
+
+/* Фотографии */
+.gallery-grid img {
+  transition: transform 0.55s ease, filter 0.55s ease;
+  filter: brightness(0.82);
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.025);
+  filter: brightness(1);
+}
+
+/* Кнопки */
+.booking-button,
+.header-book {
+  transition: all 0.3s ease;
+}
+
+.booking-button:hover,
+.header-book:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(214, 179, 106, 0.18);
+}
+
+/* Контакты */
+.contacts-info {
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.contact-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d6b36a;
+  border: 1px solid rgba(214, 179, 106, 0.4);
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.contact-detail small {
+  color: #d6b36a;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.contact-detail p,
+.contact-detail a {
+  display: block;
+  margin-top: 6px;
+  color: #f5f3ed;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.contact-detail a:hover,
+.telegram-link:hover {
+  color: #d6b36a;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.telegram-link {
+  color: #f5f3ed;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.contact-note {
+  margin-top: 25px;
+  color: #a4adbb;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Карта */
+.map-frame {
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+  transition: border-color 0.3s ease;
+}
+
+.map-frame:hover {
+  border-color: #d6b36a;
+}
+
+/* Нижний блок */
+.final-cta {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Мобильная версия */
+@media (max-width: 700px) {
+  .contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .contact-actions .booking-button,
+  .telegram-link {
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .contact-detail p,
+  .contact-detail a {
+    font-size: 13px;
+  }
+}
+
+/* Уважение к настройке уменьшения анимации */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
