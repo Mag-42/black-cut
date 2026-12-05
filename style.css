@@ -793,3 +793,32 @@ footer small {
     transition-duration: .01ms !important;
   }
 }
+/* Красивые кнопки записи */
+.header-book,
+.booking-button {
+  border-radius: 50px;
+  background: linear-gradient(135deg, #e6c982, #c49a4e);
+  color: #101725;
+  border: 1px solid rgba(255, 225, 160, 0.5);
+  box-shadow: 0 5px 22px rgba(214, 179, 106, 0.16);
+  transition: all 0.3s ease;
+}
+
+.header-book:hover,
+.booking-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 28px rgba(214, 179, 106, 0.32);
+  filter: brightness(1.08);
+}
+
+.header-book:active,
+.booking-button:active {
+  transform: scale(0.97);
+}
+
+/* Закруглённый логотип */
+.brand img {
+  border-radius: 12px;
+  overflow: hidden;
+  object-fit: cover;
+}
