@@ -214,9 +214,10 @@ a:hover {
     transform: translateY(-4px);
 }
 .logo {
-  width: 55px;
-  height: 55px;
+  width: 65px;
+  height: 65px;
   object-fit: contain;
   vertical-align: middle;
-  margin-right: 10px;
+  margin-right: 12px;
+  filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.35));
 }
